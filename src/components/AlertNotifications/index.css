@@ -1,0 +1,52 @@
+/* Write your CSS here */
+.alert-notifications-container {
+  min-height: 100vh;
+  padding: 32px;
+  background-color: #ffffff;
+  font-family: Roboto;
+}
+
+.heading {
+  color: #0f172a;
+  margin-bottom: 24px;
+}
+
+.notifications-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.icon {
+  font-size: 28px;
+  margin-right: 16px;
+}
+
+.success-icon {
+  color: #2dca73;
+}
+
+.error-icon {
+  color: #ff0b37;
+}
+
+.warning-icon {
+  color: #ffb800;
+}
+
+.info-icon {
+  color: #0f81e0;
+}
+
+.success-heading,
+.error-heading,
+.warning-heading,
+.info-heading {
+  color: #0f172a;
+  font-size: 18px;
+  margin: 0;
+}
+
+.description {
+  color: #475569;
+  margin-top: 4px;
+}
